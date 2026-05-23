@@ -1,0 +1,48 @@
+# Python environment
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Data and large files
+data/
+!data/README.md
+
+# Outputs and artifacts
+outputs/
+models/
+*.h5
+*.ckpt
+*.pth
+*.npy
+*.npz
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor
+.vscode/
+.DS_Store
+
+# Logs
+*.log
+
+# Archives
+*.zip
+*.tar.gz
+*.tgz
+__pycache__/
+.vscode/
+.idea/
+*.pyc
+*.egg-info/
+venv/
+env/
+.env
+data/**
+models/**
+outputs/**
+*.h5
+*.ckpt
+*.tar.gz
+kaggle.json
